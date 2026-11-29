@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-errors = ["sentry-sdk==2.75.0"]
+errors = ["sentry-sdk==3.0.1"]
 
 [dependency-groups]
 dev = [
