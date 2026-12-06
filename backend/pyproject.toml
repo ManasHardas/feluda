@@ -5,7 +5,7 @@ description = "Backend API, correlation engine and notification service for Neig
 requires-python = ">=3.12"
 dependencies = [
     "fastapi==0.165.0",
-    "uvicorn[standard]==0.54.0",
+    "uvicorn[standard]==0.55.0",
     "psycopg[binary,pool]==3.3.9",
     "pydantic==2.14.4",
     "pydantic-settings==2.16.3",
